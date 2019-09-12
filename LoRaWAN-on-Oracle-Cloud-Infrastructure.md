@@ -1,6 +1,6 @@
 
 ### What you'll learn in this workshop:
-* What is OCI?
+* What is Oracle Cloud Infrastructure (OCI)?
 * What is LoRaWAN?
 * How can you set up LoRaWAN quickly on OCI?
 
