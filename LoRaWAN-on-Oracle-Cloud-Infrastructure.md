@@ -8,7 +8,7 @@
 * A laptop with a browser and an SSH client (like [PuTTY](https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe) on Windows or any other SSH Client will do).
 
 ### How to start
-* Get your OCI credentials for this workshop - username/password (adbdemo01,...08)
+* Get your OCI credentials for this workshop from the workshop team - username/password (adbdemo01,...08)
 * Login into [OCI Frankfurt](https://console.eu-frankfurt-1.oraclecloud.com/) with your provided credentials.
   Your tenant is called _oractdemeabdmautodb_. 
 * Navigate to "Compute/Instances" and find your Instance that matches your user's number.
