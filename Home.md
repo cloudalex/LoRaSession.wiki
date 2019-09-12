@@ -1,4 +1,4 @@
-# Welcome to your LoRaWAN on Oracle Cloud Infrastructure session!
+## Welcome to your LoRaWAN on Oracle Cloud Infrastructure session!
 
 ### What you'll learn in this workshop:
 * What is OCI?
@@ -12,9 +12,13 @@
 * Get your OCI credentials for this workshop - username/password (adbdemo01,...08)
 * Login into OCI Frankfurt with your provided credentials
 * Navigate to "Compute/Instances" and find your Instance that matches your username
-* Find the Public IP address of your instance and connect to it
-* You'll be the _Ubuntu_ user and the config has already been done for you. Navigate to /home/ubuntu/terraform
+* Find the Public IP address of your particular instance and take a note. 
+  For connecting with SSH please use the link to the SSH private key provided during the session.
+* After login you'll be the _opc_ user and all required config has already been done for you. 
+  Navigate to /home/ubuntu/terraform
+
+### Infrastructure as Code: executing Terraform
 * Executing Terraform usually includes three different steps:
-  1. terraform plan
-  2. terraform apply
-  3. terraform destroy (if you don't like what you've built..)
+  1. `terraform plan`
+  2. `terraform apply`
+  3. `terraform destroy` (if you don't like what you've built..)
