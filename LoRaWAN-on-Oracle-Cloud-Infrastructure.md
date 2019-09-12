@@ -13,9 +13,10 @@
   Your tenant is called _oractdemeabdmautodb_. 
 * Navigate to "Compute/Instances" and find your Instance that matches your user's number.
 * Find the Public IP address of your particular instance and take a note. 
-  For connecting with SSH to the instance please use this link to the [SSH private](https://console.eu-frankfurt-1.oraclecloud.com/object-storage/buckets/oractdemeabdmautodb/SSH_Key) key provided during the session.
+  For connecting with SSH to the instance please use this link - [SSH private Key](https://console.eu-frankfurt-1.oraclecloud.com/object-storage/buckets/oractdemeabdmautodb/SSH_Key).
 * After login you'll be the _opc_ user on the instance and all required config has already been done for you. 
   Please navigate to /home/opc/terraform/scripts
+  `cd /home/opc/terraform/scripts`
 
 ### Infrastructure as Code: executing Terraform
 * Executing Terraform usually includes three different steps:
@@ -23,7 +24,7 @@
   2. `terraform apply`
   3. `terraform destroy` (if you don't like what you've built..)
 
-Before we can run anything with Terraform we need to set the variables:
+Before we can run anything with Terraform we need to set the variables required for a successful run:
 `. env-vars_FRA`
 
 Afterwards please run step 1 - _terraform plan_, followed by step 2 - _terraform apply_
