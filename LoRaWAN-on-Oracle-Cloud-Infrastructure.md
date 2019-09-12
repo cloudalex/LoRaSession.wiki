@@ -32,7 +32,7 @@ Afterwards please run step 1 - _terraform plan_, followed by step 2 - _terraform
 The deployment should start now and leave you with three provisioned instances:
  1. a LoRaWAN server, which is also running the MQTT broker based on Mosquitto
  2. a LoRaWAN Application instance which acts as a client consuming data from the MQTT broker on the LoRaWAN server
- 3. an Oracle Autonomous Datawarehouse (ADW) which can be used for gathering the data coming from the gateways
+ 3. a fully managed Oracle Autonomous Datawarehouse (ADW) which can be used for gathering and analysing the data coming from the gateways 
 
 _After successful deployment Terraform will output required information about the IP addresses used to login to the provisioned instances.
 Please use the SSH Key provided in the "ssh" subdirectory of the Terraform directory. Or simply the above link to the SSH key._
