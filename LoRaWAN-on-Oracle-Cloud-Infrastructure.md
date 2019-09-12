@@ -9,7 +9,7 @@
 
 ### How to start
 * Get your OCI credentials for this workshop - username/password (adbdemo01,...08)
-* Login into OCI Frankfurt with your provided credentials
+* Login into [OCI Frankfurt](https://console.eu-frankfurt-1.oraclecloud.com/) with your provided credentials 
 * Navigate to "Compute/Instances" and find your Instance that matches your username
 * Find the Public IP address of your particular instance and take a note. 
   For connecting with SSH please use the link to the SSH private key provided during the session.
