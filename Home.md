@@ -1,14 +1,14 @@
-## Welcome to your LoRaWAN on Oracle Cloud Infrastructure session!
+# Welcome to your LoRaWAN on Oracle Cloud Infrastructure session!
 
-# What you'll learn in this workshop:
+### What you'll learn in this workshop:
 * What is OCI?
 * What is LoRaWAN?
 * How can you set up LoRaWAN quickly on OCI?
 
-# What you need
+### What you need
 * A laptop with a browser and an SSH client (like PuTTY on Windows or any other SSH Client will do).
 
-# How to start
+### How to start
 * Get your OCI credentials for this workshop - username/password (adbdemo01,...08)
 * Login into OCI Frankfurt with your provided credentials
 * Navigate to "Compute/Instances" and find your Instance that matches your username
