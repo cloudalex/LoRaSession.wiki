@@ -22,6 +22,9 @@
   2. `terraform apply`
   3. `terraform destroy` (if you don't like what you've built..)
 
+Before we can run anything with Terraform we need to set the variables:
+`. env_vars-FRA`
+
 Please run step 1 - _terraform plan_, followed by step 2 - _terraform apply_
 
 _After successful deployment Terraform will output required information about how to login to the provisioned instances.
