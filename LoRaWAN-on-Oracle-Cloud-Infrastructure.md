@@ -5,7 +5,7 @@
 * How can you set up LoRaWAN quickly on OCI?
 
 ### What you need
-* A laptop with a browser and an SSH client (like PuTTY on Windows or any other SSH Client will do).
+* A laptop with a browser and an SSH client (like [PuTTY](https://the.earth.li/~sgtatham/putty/latest/w64/putty.exe) on Windows or any other SSH Client will do).
 
 ### How to start
 * Get your OCI credentials for this workshop - username/password (adbdemo01,...08)
