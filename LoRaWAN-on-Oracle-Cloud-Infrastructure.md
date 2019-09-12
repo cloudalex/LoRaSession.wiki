@@ -14,13 +14,15 @@
 * Find the Public IP address of your particular instance and take a note. 
   For connecting with SSH please use the link to the SSH private key provided during the session.
 * After login you'll be the _opc_ user and all required config has already been done for you. 
-  Navigate to /home/ubuntu/terraform
+  Please navigate to /home/ubuntu/terraform/scripts
 
 ### Infrastructure as Code: executing Terraform
 * Executing Terraform usually includes three different steps:
   1. `terraform plan`
   2. `terraform apply`
   3. `terraform destroy` (if you don't like what you've built..)
-Please run step 1 - terraform apply.
 
-_After successful deployment Terraform will output required information about how to login to the provisioned instances._
+Please run step 1 - _terraform plan_, followed by step 2 - _terraform apply_
+
+_After successful deployment Terraform will output required information about how to login to the provisioned instances.
+Please use the SSH Key provided in the "ssh" subdirectory of the Terraform directory._
