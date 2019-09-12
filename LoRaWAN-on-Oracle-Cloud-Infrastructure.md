@@ -21,3 +21,6 @@
   1. `terraform plan`
   2. `terraform apply`
   3. `terraform destroy` (if you don't like what you've built..)
+Please run step 1 - terraform apply.
+
+_After successful deployment Terraform will output required information about how to login to the provisioned instances._
