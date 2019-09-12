@@ -1,4 +1,3 @@
-## Welcome to your LoRaWAN on Oracle Cloud Infrastructure session!
 
 ### What you'll learn in this workshop:
 * What is OCI?
