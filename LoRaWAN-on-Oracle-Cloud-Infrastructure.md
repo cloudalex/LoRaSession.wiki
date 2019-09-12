@@ -28,6 +28,10 @@ Before we can run anything with Terraform we need to set the variables required 
 `. env-vars_FRA`
 
 Afterwards please run step 1 - _terraform plan_, followed by step 2 - _terraform apply_
+The deployment should start now and leave you with three provisioned instances:
+ 1. a LoRaWAN server, which is a MQTT broker
+ 2. a LoRaWAN Application instance that is a client, consuming data from the MQTT broker on the LoRaWAN server
+ 3. an Autonomous Datawarehouse (ADW) which can be used for gathering the data coming from the sensors
 
 _After successful deployment Terraform will output required information about the IP addresses used to login to the provisioned instances.
 Please use the SSH Key provided in the "ssh" subdirectory of the Terraform directory. Or the above Link to the SSH key._
