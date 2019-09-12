@@ -24,7 +24,7 @@
   3. `terraform destroy` (if you don't like what you've built..)
 
 Before we can run anything with Terraform we need to set the variables:
-`. env_vars-FRA`
+`. env-vars_FRA`
 
 Please run step 1 - _terraform plan_, followed by step 2 - _terraform apply_
 
