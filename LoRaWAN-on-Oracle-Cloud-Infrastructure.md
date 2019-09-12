@@ -13,8 +13,8 @@
   Your tenant is called _oractdemeabdmautodb_. 
 * Navigate to "Compute/Instances" and find your Instance that matches your user's number.
 * Find the Public IP address of your particular instance and take a note. 
-  For connecting with SSH to the instance please use the link to the [SSH private](https://console.eu-frankfurt-1.oraclecloud.com/object-storage/buckets/oractdemeabdmautodb/SSH_Key) key provided during the session.
-* After login you'll be the _opc_ user and all required config has already been done for you. 
+  For connecting with SSH to the instance please use this link to the [SSH private](https://console.eu-frankfurt-1.oraclecloud.com/object-storage/buckets/oractdemeabdmautodb/SSH_Key) key provided during the session.
+* After login you'll be the _opc_ user on the instance and all required config has already been done for you. 
   Please navigate to /home/opc/terraform/scripts
 
 ### Infrastructure as Code: executing Terraform
@@ -26,7 +26,7 @@
 Before we can run anything with Terraform we need to set the variables:
 `. env-vars_FRA`
 
-Please run step 1 - _terraform plan_, followed by step 2 - _terraform apply_
+Afterwards please run step 1 - _terraform plan_, followed by step 2 - _terraform apply_
 
-_After successful deployment Terraform will output required information about how to login to the provisioned instances.
-Please use the SSH Key provided in the "ssh" subdirectory of the Terraform directory._
+_After successful deployment Terraform will output required information about the IP addresses used to login to the provisioned instances.
+Please use the SSH Key provided in the "ssh" subdirectory of the Terraform directory. Or the above Link to the SSH key._
