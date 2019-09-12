@@ -14,7 +14,7 @@
 * Find the Public IP address of your particular instance and take a note. 
   For connecting with SSH to the instance please use the link to the [SSH private](https://console.eu-frankfurt-1.oraclecloud.com/object-storage/buckets/oractdemeabdmautodb/SSH_Key) key provided during the session.
 * After login you'll be the _opc_ user and all required config has already been done for you. 
-  Please navigate to /home/ubuntu/terraform/scripts
+  Please navigate to /home/opc/terraform/scripts
 
 ### Infrastructure as Code: executing Terraform
 * Executing Terraform usually includes three different steps:
