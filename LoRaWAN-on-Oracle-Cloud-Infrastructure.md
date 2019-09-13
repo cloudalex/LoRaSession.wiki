@@ -13,10 +13,7 @@
   Your tenant is called _oractdemeabdmautodb_. 
 * Navigate to "Compute/Instances" and find your Instance that matches your user's number.
 * Find the Public IP address of your particular instance and take a note. 
-  For connecting with SSH to the instance please use this link - [SSH private Key](https://console.eu-frankfurt-1.oraclecloud.com/object-storage/buckets/oractdemeabdmautodb/SSH_Key) and username _opc_.
-  [Key, PuTTY format](
-https://objectstorage.eu-frankfurt-1.oraclecloud.com/p/F68GqtVNpeXahnG9dz8sLQ4uGLsN1cchFwfahnuLBhM/n/oractdemeabdmautodb/b/SSH_Key/o/DEMO_participant_ssh_private_key.ppk)
-[Key, OpenSSH format](https://objectstorage.eu-frankfurt-1.oraclecloud.com/p/3ICLZGrQUAnP_oDRa7o-djYIwkOEAEGbAIZeZlKxYUo/n/oractdemeabdmautodb/b/SSH_Key/o/id_rsa.pem)
+  For connecting with SSH to the instance please use this link (KEY HAS BEEN REMOVED).
 * After login you'll be the _opc_ user on the instance and all required config has already been done for you. 
   Please navigate to /home/opc/terraform/scripts
   `cd /home/opc/terraform/scripts`
