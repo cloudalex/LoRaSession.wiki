@@ -13,7 +13,7 @@
   Your tenant is called _oractdemeabdmautodb_. 
 * Navigate to "Compute/Instances" and find your Instance that matches your user's number.
 * Find the Public IP address of your particular instance and take a note. 
-  For connecting with SSH to the instance please use this link (KEY HAS BEEN REMOVED).
+  For connecting with SSH to the instance please use this link (KEY HAS BEEN REMOVED after session).
 * After login you'll be the _opc_ user on the instance and all required config has already been done for you. 
   Please navigate to /home/opc/terraform/scripts
   `cd /home/opc/terraform/scripts`
